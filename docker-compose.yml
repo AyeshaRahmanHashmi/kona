@@ -1,0 +1,14 @@
+# Backend only. Run the frontend with `npm run dev:frontend` or serve frontend/dist from any static host.
+services:
+  api:
+    build: ./backend
+    ports: ["4000:4000"]
+    environment:
+      NODE_ENV: production
+      JWT_ACCESS_SECRET: ${JWT_ACCESS_SECRET:?set JWT_ACCESS_SECRET}
+      CLIENT_ORIGIN: ${CLIENT_ORIGIN:-http://localhost:5173}
+      DB_FILE: /data/nook.db
+      LOG_DIR: /data/logs
+    volumes: ["nook-data:/data"]
+volumes:
+  nook-data:

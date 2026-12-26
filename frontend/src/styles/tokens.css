@@ -1,0 +1,38 @@
+/* Design tokens. Change colours, fonts and spacing here and the whole site follows.
+   Dark mode only overrides the colour tokens. */
+:root {
+  --bg: #eef1ea;
+  --surface: #f8faf5;
+  --surface-2: #e7ece4;
+  --ink: #17302b;
+  --muted: #5b6f69;
+  --accent: #1f6f66;
+  --accent-ink: #ffffff;
+  --lamp: #f0b429;
+  --line: #cfd8d0;
+  --danger: #b3402a;
+  --ok: #2e7d4f;
+
+  --font-display: 'Young Serif', Georgia, serif;
+  --font-body: 'Figtree', system-ui, -apple-system, 'Segoe UI', sans-serif;
+
+  --radius: 16px;
+  --shadow: 0 16px 32px -16px rgba(0, 0, 0, 0.35);
+  --header-h: 64px;
+  color-scheme: light;
+}
+
+:root[data-theme='dark'] {
+  --bg: #101b19;
+  --surface: #172623;
+  --surface-2: #1d302c;
+  --ink: #e6efe9;
+  --muted: #95aba4;
+  --accent: #5cc8b8;
+  --accent-ink: #0d1a17;
+  --line: #27403b;
+  --danger: #ef7d66;
+  --ok: #6fd39a;
+  --shadow: 0 16px 32px -16px rgba(0, 0, 0, 0.7);
+  color-scheme: dark;
+}
